@@ -4,3 +4,7 @@ dist/
 .env
 __pycache__/
 *.pyc
+cookies.txt
+data/
+*.csv
+*.zip
