@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "target": "es2022",
+        "useDefineForClassFields": true,
+        "module": "esnext",
+        "lib": ["es2022", "dom", "dom.iterable"],
+        "moduleResolution": "bundler",
+        "isolatedModules": true,
+        "noEmit": true,
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+        "skipLibCheck": true
+    },
+    "include": ["src"]
+}
